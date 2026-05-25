@@ -1,0 +1,64 @@
+
+.hero{
+    display: flex;
+    justify-content: space-around;
+}
+.ball{
+     display: flex;
+ justify-content: space-between;
+}
+button{
+    color: white;
+    background-color: black;
+    border: none;
+    padding: 10px 40px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 8%;
+    cursor: pointer;
+    border-radius: 12px;
+}
+.footer {
+    display: flex;
+    gap: 2rem;
+    text-align: center;
+    margin-left: 2%;
+    margin-top: -5%;
+}
+b{
+    font-size: 35px;
+}
+.large{
+     font-size: 30px;
+}
+#batton{
+    color: gray;
+    background-color: white;
+    border: none;
+    padding: 10px 40px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 8%;
+    cursor: pointer;
+    border-radius: 12px;
+     border: 2px solid gray;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.two{
+
+    margin-bottom: 10%;
+    word-spacing: 15px;
+}
+#page{
+    font-size: 50%;
+    color: grey;
+}
+.one p{
+ word-spacing: 15px;
+}
