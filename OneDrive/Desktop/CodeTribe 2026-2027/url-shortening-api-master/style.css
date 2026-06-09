@@ -1,0 +1,184 @@
+/*top part*/
+.upper{
+    display: flex;
+    justify-content: space-between;
+}
+.upper1 p{
+    space-between: 100px;
+}
+.upper a {
+    text-decoration: none;
+    color: hsl(257, 7%, 63%);
+    
+
+}
+
+body {
+  font-family: "Epilogue", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+   
+
+button{
+    
+    background-color:hsl(180, 66%, 49%) ;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 8%;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.upper h1{
+    display: flex;
+}
+/*body*/
+
+.up{
+    display: flex;
+    justify-content: space-around;
+}
+.upleft img {
+    width: 400px;
+    height: 300px;
+}
+.image img{
+    background-color:  hsl(257, 27%, 26%);
+    border-radius: 10px;
+    width: 50%;
+    margin-left: 20%;
+   margin-top: 50px;
+}
+#midel {
+ background-color: hsl(0, 3%, 94%);
+}
+#midel h1{
+    color:white;
+ margin-left: 30%;
+ align-content: center ;
+}
+#midel hr{
+    margin-top: 20%;
+}
+#midel p{
+    margin-left: 30%;
+    margin-bottom: 50px;
+    align-content: center;
+}
+
+.short1 input{
+    position: absolute;
+    width: 30%;
+    height: 30px;
+    margin-top: -5%;
+    margin-left: 23%;
+}
+.short1 button{
+    position: absolute;
+    margin-top: -5%;
+    margin-left: 57%;
+    border-radius: 5px;
+    font-size:18px
+}
+.upright button{
+width: 105px;
+}
+body{
+    justify-content: space-around;
+}
+.footer{
+    background-color: black;
+    padding: 40px;
+    color:aliceblue;
+
+}
+.box{
+    display: flex;
+}
+.box1{
+    position: relative;
+    width: 200px;
+    height: 250px;
+    padding: none;
+    background-color:aliceblue;
+    margin-bottom: 200px;
+    margin-left: 300px;
+    margin-top: -10%;
+}
+.box{
+    justify-content: center;
+    
+}
+#one img{
+    position:absolute;
+    background-color:  hsl(257, 27%, 26%);
+    border-radius:34px;
+    margin-bottom:300px;
+    margin-top: -170px;
+    margin-left: 280px;
+    
+}
+.box2{
+    position: relative;
+    width: 200px;
+    height: 250px;
+    padding: none;
+    background-color:aliceblue;
+    margin:auto ;
+    margin-top: -80px;
+    margin-left: -10px;
+}
+#two img{
+    position: relative;
+    background-color:  hsl(257, 27%, 26%);
+    border-radius:34px;
+    margin-bottom:100px;
+    margin-left: 80px;
+    margin-top: -100px;
+}
+.box3{
+    position: relative;
+    width: 200px;
+    height: 250px;
+    padding: auto;
+    background-color:aliceblue;
+    margin:auto ;
+    margin-top: -30px;
+    margin-right: 400px;
+}
+#three img{
+    position: absolute;
+    background-color:  hsl(257, 27%, 26%);
+    border-radius:34px;
+    margin-bottom:20px;
+    margin-left: 20px;
+     margin-top: -60px;
+
+}
+#imgi h1 {
+margin-left: 36%;
+}
+#imgi button{
+    margin-left: 44%;
+    margin-top: 20px;
+}
+#imgi img{
+    margin-bottom:-12%;
+    width: 100%;
+    background-color:hsl(257, 27%, 26%);
+}
+
+.footer{
+    display: flex;
+    align-items:center;
+    justify-content: space-around;
+}
+.foot1 img{
+    color:aliceblue;
+}
+

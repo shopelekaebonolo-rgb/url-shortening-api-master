@@ -1,0 +1,66 @@
+
+
+body{
+    
+}
+.one {
+    background-image: url('./assets/images/bg-sidebar-desktop.svg')   ;
+    background-repeat: no-repeat;
+    height: 800px;
+    width: 100%;
+}
+
+input {
+  width: 350px;
+  height: 35px;
+  border-radius: 5px;
+  border-color: hsl(231, 11%, 63%);
+  border-style: solid;
+}
+
+
+.bat{
+        
+    margin-top: 60%;
+    margin-left: 75%;
+    color: rgb(231, 231, 231);
+    background-color: hsl(213, 96%, 18%);
+    border-radius: 5px;
+    height: 45px;
+    width: 110px;
+}
+
+.flex{
+    display: flex;
+}
+.two{
+    margin-right: 1200px;
+
+}
+.two h1{
+    color:hsl(213, 96%, 18%) ;
+    font-size: 200%;
+}
+.two p{
+    color: hsl(231, 11%, 63%);
+}
+label{
+    color:hsl(228, 45%, 44%) ;
+}
+div h1{
+    font-size: 20px;
+}
+ol{
+    color: white;
+}
+ol p{
+    font-size: 12px;
+      margin-top: 10px;
+
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+ol div{
+  
+}
