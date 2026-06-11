@@ -1,0 +1,196 @@
+body{
+    background-color: hsl(227, 75%, 14%);
+  font-family: "Epilogue", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:200;
+  font-style:normal;
+}
+.topbar{
+    background-color: hsl(225, 23%, 24%);
+    height: auto;
+    margin: 50px;
+    padding: 3px;
+    display: flex;
+    border-radius: 10px;
+    justify-content: space-between;
+   
+}
+.logo img{
+    margin-top: 6px;
+}
+.sun button{
+margin-top: 10px;
+margin-bottom: 7px;
+margin-right: 5px;
+border-radius: 0%;
+padding-left:10px ;
+padding-right:10px ;
+padding-bottom: 8px;
+padding-top:8px ;
+border-radius: 10px;
+border: none;
+    }
+.midaltop{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.rightpart{
+    font-size:20px ;
+    color: hsl(200, 60%, 99%);
+}
+.rightpart h1{
+    margin-top: -20px;
+    margin-left: 10px;
+}
+.leftpart {
+    word-spacing: 10px;
+}
+button{
+     
+    background-color: hsl(226, 11%, 37%);
+    border: 1px;
+    border-style: solid;
+    border-radius: 30px;
+    padding: 10px 40px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 8%;
+    cursor: pointer;
+    margin-top: -60px;
+    font-size:13px ;
+    color:hsl(200, 60%, 99%) ;
+    border-color: hsl(200, 60%, 99%);
+}
+.colorbutton{
+    border-radius: 70px;
+    background-color: hsl(3, 86%, 64%);
+    color: hsl(227, 75%, 14%);
+    padding-left:30px ;
+    padding-right:30px ;
+    border-color: hsl(225, 23%, 24%);
+}
+
+.firstsection{
+    display: flex;
+    gap: 5px;
+    justify-content: space-around;
+
+}
+.secondsection{
+    display: flex;
+ gap: 10px;
+ justify-content: space-around;
+}
+.thirdsection{
+    display: flex;
+ gap: 10px;
+ justify-content: space-around;
+}
+.fourthsection{
+    display: flex;
+     gap: 10px;
+    justify-content: space-around;
+}
+.boxs{
+    background-color: hsl(225, 23%, 24%);
+    border-radius: 22px;
+    border: 1px;
+    border-style: solid;
+    width: 800px;
+    height: auto;
+    margin-bottom: 10px;
+    display: flex;
+    padding-bottom:30px ;
+    padding-left:30px ;
+    padding-right:30px ;
+    padding-top: 30px;
+    border-color: hsl(217, 61%, 90%);
+  
+
+    
+}
+.IMG{
+    margin-right: 10px;
+    margin-top: 13px;
+}
+.boxs h3{
+    color: hsl(0, 0%, 93%);
+}
+.boxs p{
+    color: hsl(217, 61%, 90%);
+    margin-bottom: 40px;
+}
+.removebutton{
+    background-color: hsl(226, 11%, 37%);
+    border: 1px;
+    border-color:hsl(217, 61%, 90%) ;
+    border-radius: 30px;
+    border-style: solid;
+    padding: 10px 40px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 8%;
+    cursor: pointer;
+    margin-top: -60px;
+    font-size:13px ;
+    color:hsl(200, 60%, 99%) ;
+    margin-left: -60px;
+}
+/* The container that holds the switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+
+}
+
+/* Hide the default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The background slider track */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: hsl(3, 86%, 64%);
+  transition: .4s;
+  border-radius: 34px;
+}
+
+/* The sliding knob */
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+/* Change background color when the checkbox is checked */
+input:checked + .slider {
+  background-color: hsl(0, 0%, 78%);
+}
+
+/* Move the knob to the right when checked */
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+.bottomprtofbox{
+    display: flex;
+    justify-content: space-between;
+}
